@@ -1,4 +1,4 @@
-
+Write a program to represent a dequeue using linked list, also write function add and delete from dequeue
 #include<stdio.h>
 
 #include<stdlib.h>
